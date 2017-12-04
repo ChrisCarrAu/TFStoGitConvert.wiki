@@ -29,3 +29,10 @@ If you have not configured Git with a username and email address, you will also 
 git config --global user.name "[User name]"
 git config --global user.email "[Email address]"
 ```
+## Perform clone of TFS repository to Git
+Close any VS which is open to close connection to TFS
+Copy AUTHORS into the folder from which you will execute the following statement.
+Execute:
+```
+git tfs clone --branches=all --authors=AUTHORS [http://TFS Repository] [Folder to clone] [local Git repository folder name]
+```
