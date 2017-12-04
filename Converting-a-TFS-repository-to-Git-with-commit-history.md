@@ -11,8 +11,9 @@ ORDER BY disambiguation
 Use this to create your mapping file with one entry per line in the format 
 [TFSUserName]=[Username] <[email address]>
 for example:
+```
 MyRepositoryName\ChrisCarr=Chris Carr <chris@appthem.com>
-
+```
 Name this file AUTHORS
 
 To set up git-tfs on your local machine, install
