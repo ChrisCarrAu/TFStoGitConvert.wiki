@@ -6,6 +6,6 @@ Using the tfs-git command line tool, you can clone a TFS repository into a Git r
 
 What I ended up doing to preserve both the TFS commit history and the labels in Git was to create two repositories:
 
-1. A conversion of the entire TFS repository without labels (for commit history)
+1. A conversion of the entire TFS repository without labels (for commit history) [link](https://github.com/ChrisCarrAu/TFStoGitConvert)
 1. A second run into a separate repository with complete changesets for each TFS label.
 
