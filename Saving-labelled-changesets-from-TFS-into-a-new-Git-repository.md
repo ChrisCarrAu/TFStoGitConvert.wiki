@@ -1,5 +1,10 @@
 The batch file under source control expects a folder named "working" under the current folder with a Git repository inside it.
 
+It expects three parameters:
+* %1 = subfolder under the main folder in TFS
+* %2 = TFS label to retrieve
+* %3 = Git Tag to apply to the code retrieved from TFS by label
+
 The process that the batch file follows is:
 
 ## Extracting files from TFS
