@@ -1,0 +1,17 @@
+The batch file under source control expects a folder named "working" under the current folder with a Git repository inside it.
+
+The process that the batch file follows is:
+
+## Extracting files from TFS
+* Check that the working folder exists, and that it contains a git repository (or stop processing)
+* Change folder to working
+* Clear the working folder (but leaving the .git folder) - you will need to customise this bit.
+* Connect to TFS - creating a local workspace named MyWorkspace
+* Map the workspace to the current folder
+* Get source from TFS by label
+* Delete the local workspace we created above (MyWorkspace) - note that it executed a workspaces command first - this prevents the /delete command from random failures.
+
+## Importing source into Git
+* Create the readme.cmd file
+* Copy .gitignore into the working folder
+* Committing the source to your local Git repository, commit it and tag it with the new tag
