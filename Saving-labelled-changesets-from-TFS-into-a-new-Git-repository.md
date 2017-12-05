@@ -5,6 +5,8 @@ It expects three parameters:
 * %2 = TFS label to retrieve
 * %3 = Git Tag to apply to the code retrieved from TFS by label
 
+You will also need to provide a .gitignore file to use that must be in the same folder as your batch file. You can download this from several places on the net.
+
 The process that the batch file follows is:
 
 ## Extracting files from TFS
