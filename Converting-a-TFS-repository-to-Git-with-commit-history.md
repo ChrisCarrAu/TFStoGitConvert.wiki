@@ -1,4 +1,4 @@
-The following converts a TFS repository to a new Git repository with the existing TFS commit history kept intact.
+To convert a TFS repository to a new Git repository with the existing TFS commit history kept intact:
 
 Firstly, you will need to create a map of TFS users to Git users. The easiest way to create the list of TFS users (TFS 2010) is via MSSQL with the following statement:
 ```SQL
