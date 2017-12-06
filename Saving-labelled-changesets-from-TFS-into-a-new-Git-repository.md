@@ -1,4 +1,4 @@
-The batch file under source control expects a folder named "working" under the current folder with a Git repository inside it.
+The [batch file](https://github.com/ChrisCarrAu/TFStoGitConvert/blob/master/convert.bat) under source control expects a folder named "working" under the current folder with a Git repository inside it.
 
 It expects three parameters:
 * %1 = subfolder under the main folder in TFS
