@@ -15,7 +15,7 @@ for example:
 MyRepositoryName\ChrisCarr=Chris Carr <chris@appthem.com>
 ```
 Name this file AUTHORS
-## Install git-tfs
+## Install and configure git-tfs
 To set up git-tfs on your local machine, install
 * git-tfs
 * VS 2013 with Team Explorer (if required)
@@ -30,6 +30,8 @@ If you have not configured Git with a username and email address, you will also 
 git config --global user.name "[User name]"
 git config --global user.email "[Email address]"
 ```
+Note: If you do not have your user.name and user.email set, it will perform the clone operation but will fail right at the end with an ambiguous error.
+
 ## Perform clone of TFS repository to Git
 Close any VS which is open to close connection to TFS
 Copy AUTHORS into the folder from which you will execute the following statement.
