@@ -1,5 +1,5 @@
 To convert a TFS repository to a new Git repository with the existing TFS commit history kept intact:
-
+## Create a map of TFS users to user name & email address
 Firstly, you will need to create a map of TFS users to Git users. The easiest way to create the list of TFS users (TFS 2010) is via MSSQL with the following statement:
 ```SQL
 SELECT disambiguation 
@@ -15,7 +15,7 @@ for example:
 MyRepositoryName\ChrisCarr=Chris Carr <chris@appthem.com>
 ```
 Name this file AUTHORS
-
+## Install git-tfs
 To set up git-tfs on your local machine, install
 * git-tfs
 * VS 2013 with Team Explorer (if required)
